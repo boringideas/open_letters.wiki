@@ -1,3 +1,3 @@
-Welcome to the open_letters wiki!
+A collection of open letters to TD Bank
 
 see [pages](https://boringideas.github.io/open_letters)
